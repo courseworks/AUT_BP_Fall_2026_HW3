@@ -2,7 +2,7 @@
 
   
 
-<p align="center"><strong>Deadline:  of Aban - Friday - 23:59 o'clock</strong></p>
+<p align="center"><strong>Deadline: 12 Dey 1405 (January 2, 2027) - Saturday - 23:59 (Iran Time)</strong></p>
 
   
 
